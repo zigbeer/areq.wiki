@@ -1,20 +1,3 @@
-# areq  
-A timeout controller for asynchronous requests with defer.  
-
-[![Travis branch](https://img.shields.io/travis/zigbeer/areq/master.svg?maxAge=2592000)](https://travis-ci.org/zigbeer/areq)
-[![npm](https://img.shields.io/npm/v/areq.svg?maxAge=2592000)](https://www.npmjs.com/package/areq)
-[![npm](https://img.shields.io/npm/l/areq.svg?maxAge=2592000)](https://www.npmjs.com/package/areq)
-
-<br />
-## Table of Contents
-
-1. [Overiew](#Overiew)  
-2. [Installation](#Installation)  
-3. [Usage](#Usage)
-4. [APIs](#APIs)  
-
-<br />
-
 <a name="Overiew"></a>  
 ## 1. Overview  
 
