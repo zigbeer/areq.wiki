@@ -47,14 +47,6 @@ fooAsyncReq(function (err, result) {
 <a name="APIs"></a>
 ## 4. APIs
 
-* [new Areq()](#API_Areq)
-* [.register()](#API_register)
-* [.resolve()](#API_resolve)
-* [.reject()](#API_reject)
-* [.getRecord()](#API_getRecord)
-* [.isEventPending()](#API_isEventPending)
-
-********************************************
 <a name="API_Areq"></a>
 ### new Areq(emitter[, areqTimeout])
 > Create an instance of Areq Class, which will be denoted as `areq` in this document.  
