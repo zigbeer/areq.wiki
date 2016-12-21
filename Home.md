@@ -1,16 +1,18 @@
-<a name="Overiew"></a>  
+<a name="Overview"></a>  
 ## 1. Overview  
 
 **areq** is a timeout controller for asynchronous requests with Promise defers (e.g., Q.defer()). It tackles the event listener registering and timeout rejection for you.  
   
 
 <a name="Installation"></a>
+<br />
 ## 2. Installation
 
 > $ npm install areq --save
   
 
 <a name="Usage"></a>
+<br />
 ## 3. Usage
 
 ```js
@@ -45,9 +47,11 @@ fooAsyncReq(function (err, result) {
 ```
   
 <a name="APIs"></a>
+<br />
 ## 4. APIs
 
 <a name="API_Areq"></a>
+<br />
 ### new Areq(emitter[, areqTimeout])
 > Create an instance of Areq Class, which will be denoted as `areq` in this document.  
 
@@ -69,8 +73,9 @@ var areq = new Areq(foo_nwk_controller);
 // foo_nwk_controller is your event emitter to dispatch messages from lower layer
 ```
   
-********************************************
 <a name="API_register"></a>
+<br />
+********************************************
 ### register(evt, deferred, listener[, time])
 > Register an unique event to listen for the specific response coming from the emitter.  
 
@@ -125,8 +130,9 @@ myAreqMethod(function (err, rsp) {
 });
 ```
   
-********************************************
 <a name="API_resolve"></a>
+<br />
+********************************************
 ### resolve(evt, value)
 > Resolve the received response if the response is exactly that you need.  
 
@@ -168,8 +174,9 @@ myAreqMethod(function (err, rsp) {
 });
 ```
   
-********************************************
 <a name="API_reject"></a>
+<br />
+********************************************
 ### reject(evt, err)
 > Reject the received response if the response is not what you need.  
 
@@ -187,8 +194,9 @@ myAreqMethod(function (err, rsp) {
 See the exmaple given with [resolve()](#API_resolve_example) method.
   
 
-********************************************
 <a name="API_getRecord"></a>
+<br />
+********************************************
 ### getRecord(evt)
 > Get record of the given event name. Returns undefined if not found.  
 
@@ -208,8 +216,9 @@ areq.getRecord('AF:incomingMsg:6:11:162');  // { deferred: xxx, listener: yyy }
 areq.getRecord('No_such_event_is_waiting');  // undefined
 ```
   
-********************************************
 <a name="API_isEventPending"></a>
+<br />
+********************************************
 ### isEventPending(evt)
 > Checks if the event is pending. Usually, if you find someone is pending over there, it is suggested to change a new event to listen to. For example, get another transection id to make a new event name for your request.  
 
